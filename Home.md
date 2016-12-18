@@ -1,6 +1,9 @@
 Welcome to the makergamer wiki!  
 
-MakerGamer <del>is</del> <ins>will be</ins> a fantasy console that allows for downloading, playing, editing, and sharing games written in Python, HTML/JavaScript, and [Scratch](https://scratch.mit.edu). So far, it is just a work in progress. Eventually, it will run on [PocketCHIP](https://getchip.com/pages/pocketchip).  
+MakerGamer <del>is</del> <ins>will be</ins> a fantasy console that allows for downloading, playing, editing, and sharing games written in Python 3/Pygame, HTML/JavaScript, and [Scratch](https://scratch.mit.edu). So far, it is just a work in progress. 
+I've been developing it on Ubuntu, but eventually it will run on [PocketCHIP](https://getchip.com/pages/pocketchip).  
+
+Run `makergamer.py` with Python 3. You must have [pygame](https://www.pygame.org/wiki/Getting Started) installed.
 
 MakerGamer has 6 different "apps":  
 
