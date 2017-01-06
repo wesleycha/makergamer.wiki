@@ -1,6 +1,6 @@
 The MakerGamer downloader can accept both GitHub repo names and Scratch Project IDs.  
 
-For example, type `wesleycha/mg-test-py` into the box and press the Download button. Git is used to download these files.  
+For example, type `wesleycha/squirrel` into the box and press the Download button. Git is used to download these files.  
 
 You can now go into the Play menu and play the game you just downloaded, Tetromino for Idiots.
 
