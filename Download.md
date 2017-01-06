@@ -4,4 +4,4 @@ For example, type `wesleycha/mg-test-py` into the box and press the Download but
 
 You can now go into the Play menu and play the game you just downloaded, Tetromino for Idiots.
 
-Scratch downloading functionality has not been added yet.
+Scratch downloading functionality is still beta. You will need phosphorus cloned in the home directory, just like MakerGamer.
