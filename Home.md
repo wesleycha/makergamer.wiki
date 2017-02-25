@@ -4,7 +4,9 @@ MakerGamer <del>is</del> <ins>will be</ins> a fantasy console that allows for do
 I've been developing it on Ubuntu, but the target platform is [PocketCHIP](https://getchip.com/pages/pocketchip).
 (Everything except playing .html projects will work fine).  
 
-Run `makergamer.py` with Python 3. You must have [pygame](https://www.pygame.org/wiki/Getting Started) and requests (`sudo pip3 install requests`)installed. 
+Run `makergamer.py` with Python 3. You must have [pygame](https://www.pygame.org/wiki/Getting Started) and requests (`sudo pip3 install requests`) installed. 
+
+MakerGamer has a demo mode that can be activated using `--demo`. For now, it just disables new downloads or removals.
 
 MakerGamer has 6 different "apps":  
 
